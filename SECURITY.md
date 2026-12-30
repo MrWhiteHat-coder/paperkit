@@ -19,4 +19,4 @@ PaperKit processes every file inside your browser tab. There is no server code, 
 
 ## Reporting a vulnerability
 
-Please use **GitHub → Security → Report a vulnerability** (private) on this repository, or email **anisdev266@gmail.com**. Please don't open a public issue for security problems. We'll reply within a few days.
+Please use **GitHub → Security → Report a vulnerability** (private) on this repository, or email **support@revontechnologies.in**. Please don't open a public issue for security problems. We'll reply within a few days.

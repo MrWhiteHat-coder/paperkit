@@ -7,7 +7,7 @@
 Merge, compress, sign, lock, OCR and exam-ready photos, all done inside your browser by a tiny paper buddy called <b>Kit</b>.</p>
 
 <p align="center">
-  <a href="https://paperkit-app.pages.dev"><img alt="Open PaperKit" src="https://img.shields.io/badge/%E2%96%B6%20Open%20PaperKit-D4FF3A?style=for-the-badge&labelColor=0E0C16"></a>
+  <a href="https://paperkit-app-cun.pages.dev"><img alt="Open PaperKit" src="https://img.shields.io/badge/%E2%96%B6%20Open%20PaperKit-D4FF3A?style=for-the-badge&labelColor=0E0C16"></a>
   <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/MrWhiteHat-coder/paperkit"><img alt="Deploy to Cloudflare" src="https://deploy.workers.cloudflare.com/button"></a>
   <a href="https://codespaces.new/MrWhiteHat-coder/paperkit"><img alt="Open in GitHub Codespaces" src="https://github.com/codespaces/badge.svg"></a>
 </p>
@@ -32,8 +32,8 @@ Most "free PDF" websites upload your Aadhaar, marksheets and bank statements to 
 
 | Where | How |
 |---|---|
-| 🌐 **Any browser** | Go to **[paperkit-app.pages.dev](https://paperkit-app.pages.dev)**. That's it. |
-| 🔗 **Straight to a tool** | Every tool has its own link: [`/merge`](https://paperkit-app.pages.dev/merge) · [`/compress`](https://paperkit-app.pages.dev/compress) · [`/exam`](https://paperkit-app.pages.dev/exam) · [`/sign`](https://paperkit-app.pages.dev/sign) … |
+| 🌐 **Any browser** | Go to **[paperkit-app-cun.pages.dev](https://paperkit-app-cun.pages.dev)**. That's it. |
+| 🔗 **Straight to a tool** | Every tool has its own link: [`/merge`](https://paperkit-app-cun.pages.dev/merge) · [`/compress`](https://paperkit-app-cun.pages.dev/compress) · [`/exam`](https://paperkit-app-cun.pages.dev/exam) · [`/sign`](https://paperkit-app-cun.pages.dev/sign) … |
 | 📲 **Android** | Open the site → tap **Install PaperKit** (or menu ⋮ → *Install app*). Now you can **Share → PaperKit** from WhatsApp, Files or Gmail. |
 | 🍎 **iPhone / iPad** | Open in Safari → **Share ⬆ → Add to Home Screen**. |
 | 💻 **Windows / Mac (Chrome or Edge)** | Click the install icon in the address bar. After that you can right-click a PDF → **Open with → PaperKit**. |
@@ -127,7 +127,7 @@ powershell -ExecutionPolicy Bypass -File serve.ps1   # Windows, no Node needed
 
 ## Credits
 
-Built by **[AnisDev](https://anisdev.pages.dev)** as part of the GitHub series (our own tools, episode 2).
+Built by **[MrWhiteHat](https://github.com/MrWhiteHat-coder)** as part of the GitHub series (our own tools, episode 2).
 Thanks to the open-source libraries listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 **License:** [MIT](LICENSE)
