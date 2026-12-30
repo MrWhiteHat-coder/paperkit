@@ -89,7 +89,7 @@ function home() {
     h('p', { text: 'Want it 100% local, even without this website? Paste one line in a terminal. It downloads PaperKit and opens it in your browser.' }),
     code('Windows (PowerShell)', cmdWin), code('Mac / Linux', cmdNix)),
     h('a', { class: 'btn ghost', href: REPO, target: '_blank', rel: 'noopener', text: '⭐ Source on GitHub' }));
-  w.append(ib, rb, h('p', { class: 'foot' }, 'Made with ♥ by ', h('a', { href: 'https://anisdev.pages.dev', target: '_blank', rel: 'noopener', text: 'AnisDev' }), ' · Free & open source (MIT) · ', h('a', { href: REPO, target: '_blank', rel: 'noopener', text: 'GitHub' }), h('br'), 'Your files are processed on your device and never sent to any server.'));
+  w.append(ib, rb, h('p', { class: 'foot' }, 'Made with ♥ by ', h('a', { href: 'https://github.com/MrWhiteHat-coder', target: '_blank', rel: 'noopener', text: 'MrWhiteHat' }), ' · Free & open source (MIT) · ', h('a', { href: REPO, target: '_blank', rel: 'noopener', text: 'GitHub' }), h('br'), 'Your files are processed on your device and never sent to any server.'));
   view.append(w);
 }
 
